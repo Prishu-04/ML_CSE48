@@ -6,7 +6,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, confusion_matrix, classification_report
 
 ## Load Dataset
-df = pd.read_csv("Iris.csv")
+df = pd.read_csv("C:/Users/KIIT/ML_CSE48/Week1/Iris.csv")
 
 print(df.head())
 print(df.shape)
