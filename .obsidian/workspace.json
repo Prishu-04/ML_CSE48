@@ -11,14 +11,10 @@
             "id": "a047b7158e9b177f",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Week 1/Lecture1 (Date - 4th Dec 2026).md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Lecture1 (Date - 4th Dec 2026)"
+              "title": "New tab"
             }
           }
         ]
@@ -99,7 +95,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Week 1/Lecture1 (Date - 4th Dec 2026).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +113,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Week 1/Lecture1 (Date - 4th Dec 2026).md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +155,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Week 1/Lecture1 (Date - 4th Dec 2026).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,8 +183,10 @@
   },
   "active": "a047b7158e9b177f",
   "lastOpenFiles": [
-    "Day1/Lecture1.md",
     "Week 1/Lecture1 (Date - 4th Dec 2026).md",
+    "Week1/Lecture1 (Date - 4th Dec 2026).md",
+    "Week1",
+    "Day1/Lecture1.md",
     "Week 1"
   ]
 }
