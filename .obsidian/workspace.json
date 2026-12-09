@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "Lecture2 (Date - 8th Dec 2026)"
             }
+          },
+          {
+            "id": "a2ed719ad8fd4d53",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "file:C:/Users/KIIT/Downloads/research_paper.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "research_paper"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -188,8 +201,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "a047b7158e9b177f",
+  "active": "a2ed719ad8fd4d53",
   "lastOpenFiles": [
+    "file:C:/Users/KIIT/Downloads/Student_Project_Ideas_ML_RAG.pdf",
     "Week1/wine_dataset.csv",
     "Week1/winequality.names",
     "Week1/winequality-red.csv",
@@ -209,7 +223,6 @@
     "req.txt",
     "Week1/Class_datset.py",
     "Week 1/Lecture1 (Date - 4th Dec 2026).md",
-    "Week1",
     "Day1/Lecture1.md"
   ]
 }
