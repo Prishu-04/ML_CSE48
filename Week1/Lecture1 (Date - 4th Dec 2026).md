@@ -56,8 +56,7 @@ The Machine Learning start file handling.
 ---
 # 4. Graph Interpretation
 ## Graph of y=x
-![[Pasted image 20261210123132.png|337]]
-
+![[Pasted image 20261210123132.png|360]]
 ## Graph for Area of the Curve
 ### Linear Curve
 * For Continuous distribution
