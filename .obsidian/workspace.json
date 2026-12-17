@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "5b8f6a2501989350",
+        "id": "dd7700be837fc567",
         "type": "tabs",
         "children": [
           {
-            "id": "ee9d902ff379d022",
+            "id": "56e28e56c3d0d213",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Week2/Lecture7 (Date -17th Dec 2026).md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Lecture7 (Date -17th Dec 2026)"
+              "title": "New tab"
             }
           }
         ]
@@ -188,10 +184,17 @@
       "bases:Create new base": false
     }
   },
-  "active": "ee9d902ff379d022",
+  "active": "5d553c95e5bd4d4f",
   "lastOpenFiles": [
-    "Week2/Lecture6 (Date - 15th Dec 2026).md",
+    "Untitled.canvas",
+    "README.md",
+    "images/Pasted image 20261210123132.png",
     "Week2/Lecture7 (Date -17th Dec 2026).md",
+    "Week2/Lec6 (research)/Research Paper.md",
+    "Week2/Lec6 (research)/Machine Unlearning Infographic.png",
+    "Week2/Lec6 (research)/complete_research_paper_flowchart.md",
+    "Week1/Lecture1 (Date - 4th Dec 2026).md",
+    "Week2/Lecture6 (Date - 15th Dec 2026).md",
     "file:C:/Users/KIIT/Downloads/GATE_DA_Topicwise_PYQ_2024-2026_Solutions.pdf",
     "complete_research_paper_flowchart.md",
     "Research Paper.md",
@@ -203,13 +206,10 @@
     "Week2/Lec5.ipynb",
     "Week2",
     "Week1/Lecture5 (Date - 14th Dec 2026).md",
-    "Week1/Lecture1 (Date - 4th Dec 2026).md",
     "Week1/Lec5.ipynb",
     "Week1/Lecture4 (Date - 11th Dec 2026).md",
     "file:C:/Users/KIIT/Downloads/notes.pdf",
-    "README.md",
     "Week1/Lec4.ipynb",
-    "images/Pasted image 20261210123132.png",
     "images/Pasted image 20261210124230.png",
     "images/Pasted image 20261210123931.png",
     "images/Pasted image 20261210123447.png",
@@ -220,7 +220,6 @@
     "file:C:/Users/KIIT/Downloads/ML_Lecture_1_Notes.md",
     "Pasted image 20261210124555.png",
     "Pasted image 20261210124535.png",
-    "Pasted image 20261210124533.png",
     "file:C:/Users/KIIT/Downloads/research_paper.pdf",
     "file:C:/Users/KIIT/Downloads/Student_Project_Ideas_ML_RAG.pdf",
     "Week1/wine_dataset.csv",
